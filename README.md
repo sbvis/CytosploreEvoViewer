@@ -17,7 +17,7 @@ EvoViewer combines project-specific components with shared ManiVault components.
 
 ### Components developed for Cytosplore EvoViewer
 
-| Repository | Role | Contributors |
+| Repository | Role | Code Contributors |
 | --- | --- | :---: |
 | [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin.git) | Marker-gene identification and gene table view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCGeneDetectPlugin&columns=6)](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin/graphs/contributors) |
 | [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin.git) | Phylogenetic tree view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCPhyTVuPlugin&columns=6)](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin/graphs/contributors) |
@@ -29,7 +29,7 @@ EvoViewer combines project-specific components with shared ManiVault components.
 
 ### Reused ManiVault components
 
-| Repository | Role | Contributors |
+| Repository | Role | Code Contributors |
 | --- | --- | :---: |
 | [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
 | [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides scatterplot visualization for point datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
