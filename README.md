@@ -17,22 +17,22 @@ EvoViewer combines project-specific components with shared ManiVault components.
 
 ### Components developed for Cytosplore EvoViewer
 
-| Repository | Role |
-| --- | --- |
-| [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin.git) | Marker-gene identification and gene table view. |
-| [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin.git) | Phylogenetic tree view. |
-| [XSCClusterRankPlugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin.git) | Cluster hierarchy view and dataset subsampling. |
-| [XSCLoaderPlugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin.git) | Loader for EvoViewer tree and metadata datasets. |
-| [XSCTreeData](https://github.com/ManiVaultStudio/XSCTreeData.git) | EvoViewer tree data structure. |
-| [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData.git) | EvoViewer species-trait metadata data structure. |
-| [EvoViewerSetupPlugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git) | Sets up the EvoViewer workspace and workflow. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [XSCGeneDetectPlugin](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin.git) | Marker-gene identification and gene table view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCGeneDetectPlugin&columns=6)](https://github.com/ManiVaultStudio/XSCGeneDetectPlugin/graphs/contributors) |
+| [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin.git) | Phylogenetic tree view. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCPhyTVuPlugin&columns=6)](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin/graphs/contributors) |
+| [XSCClusterRankPlugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin.git) | Cluster hierarchy view and dataset subsampling. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCClusterRankPlugin&columns=6)](https://github.com/ManiVaultStudio/XSCClusterRankPlugin/graphs/contributors) |
+| [XSCLoaderPlugin](https://github.com/ManiVaultStudio/XSCLoaderPlugin.git) | Loader for EvoViewer tree and metadata datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCLoaderPlugin&columns=6)](https://github.com/ManiVaultStudio/XSCLoaderPlugin/graphs/contributors) |
+| [XSCTreeData](https://github.com/ManiVaultStudio/XSCTreeData.git) | EvoViewer tree data structure. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCTreeData&columns=6)](https://github.com/ManiVaultStudio/XSCTreeData/graphs/contributors) |
+| [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData.git) | EvoViewer species-trait metadata data structure. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/XSCTreeMetaData&columns=6)](https://github.com/ManiVaultStudio/XSCTreeMetaData/graphs/contributors) |
+| [EvoViewerSetupPlugin](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin.git) | Sets up the EvoViewer workspace and workflow. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/EvoViewerSetupPlugin&columns=6)](https://github.com/ManiVaultStudio/EvoViewerSetupPlugin/graphs/contributors) |
 
 ### Reused ManiVault components
 
-| Repository | Role |
-| --- | --- |
-| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. |
-| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides scatterplot visualization for point datasets. |
+| Repository | Role | Contributors |
+| --- | --- | :---: |
+| [ManiVault Core](https://github.com/ManiVaultStudio/core.git) | Hosts plugins and provides dataset, view, and action APIs. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/core&columns=6)](https://github.com/ManiVaultStudio/core/graphs/contributors) |
+| [Scatterplot Plugin](https://github.com/ManiVaultStudio/Scatterplot.git) | Provides scatterplot visualization for point datasets. | [![Contributors](https://contrib.rocks/image?repo=ManiVaultStudio/Scatterplot&columns=6)](https://github.com/ManiVaultStudio/Scatterplot/graphs/contributors) |
 
 ## Installers
 
