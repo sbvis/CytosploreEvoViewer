@@ -93,6 +93,7 @@ EvoViewer is assembled from separate ManiVault views, a dataset loader, and cust
 - [XSCPhyTVuPlugin](https://github.com/ManiVaultStudio/XSCPhyTVuPlugin#readme): phylogenetic tree visualization and metadata.
 - [XSCClusterRankPlugin](https://github.com/ManiVaultStudio/XSCClusterRankPlugin#readme): gene hierarchy and cluster ranking workflow.
 - [XSCTreeData](https://github.com/ManiVaultStudio/XSCTreeData#readme) and [XSCTreeMetaData](https://github.com/ManiVaultStudio/XSCTreeMetaData#readme): tree and species-metadata data types.
+- [EvoViewer blog post](https://sbvis.github.io/project_blogs/?post=evoviewer): system design process description.
 
 ## Cytosplore Viewer ecosystem
 
